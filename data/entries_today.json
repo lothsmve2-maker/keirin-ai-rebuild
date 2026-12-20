@@ -2,8 +2,8 @@
   "schema_version": 4,
   "source": "KEIRIN.JP",
   "target_date": "2026-12-21",
-  "started_at": "2026-12-21T03:45:44.358353+09:00",
-  "finished_at": "2026-12-21T03:48:06.200985+09:00",
+  "started_at": "2026-12-21T07:15:44.448336+09:00",
+  "finished_at": "2026-12-21T07:18:08.563617+09:00",
   "status": "error",
   "events_found": 6,
   "events_checked": 6,
@@ -312,7 +312,7 @@
       "stage": "race_detail",
       "venue": "名古屋",
       "race_no": "6",
-      "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://keirin.jp/sp/race?encp=u93Y_4IZiF1UgerS4eAiisLv70QaavOmFpOowGXD9dw"
+      "error": "AttributeError: 'int' object has no attribute 'get'"
     },
     {
       "stage": "race_detail",
