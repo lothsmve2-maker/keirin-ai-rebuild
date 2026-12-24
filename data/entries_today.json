@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
   "source": "KEIRIN.JP",
-  "target_date": "2026-12-24",
-  "started_at": "2026-12-24T17:41:00.786633+09:00",
-  "finished_at": "2026-12-24T17:41:01.069680+09:00",
+  "target_date": "2026-12-25",
+  "started_at": "2026-12-25T01:21:11.841405+09:00",
+  "finished_at": "2026-12-25T01:21:12.345196+09:00",
   "status": "error",
   "events_found": 0,
   "events_checked": 0,
