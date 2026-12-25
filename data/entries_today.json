@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
   "source": "KEIRIN.JP",
-  "target_date": "2026-12-25",
-  "started_at": "2026-12-25T17:52:50.032158+09:00",
-  "finished_at": "2026-12-25T17:52:50.261674+09:00",
+  "target_date": "2026-12-26",
+  "started_at": "2026-12-26T01:27:25.495190+09:00",
+  "finished_at": "2026-12-26T01:27:27.037407+09:00",
   "status": "error",
   "events_found": 0,
   "events_checked": 0,
@@ -21,7 +21,7 @@
   "errors": [
     {
       "stage": "main",
-      "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://keirin.jp/sp/raceschedule"
+      "error": "ValueError: JSON解析失敗: https://keirin.jp:443/sp/sorry/index.html"
     }
   ],
   "warnings": []
